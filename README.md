@@ -1,17 +1,19 @@
 # Image Segmentation
 
-# Models :
-          Detectron2 - Mask RCNN, Faster RCNN, Pointrend
-          
-          Vanilla Mark RCNN
-          
-          Vanilla Pointrend
-          
-# Metrics:
-          
-          Dice Coefficient (F1-score)
-          IOU
+Experiments with instance and semantic segmentation across several frameworks and model families.
 
-# Ensemble:
+## Models and tools
 
+- **Detectron2:** Mask R-CNN, Faster R-CNN, and PointRend
+- **MRCNN:** a vanilla Mask R-CNN implementation
+- **Pixellib:** quick semantic and instance segmentation
 
+## Layout
+
+```
+Detectron2/   Detectron2-based experiments
+MRCNN/        vanilla Mask R-CNN
+Pixellib/     Pixellib experiments
+```
+
+Each folder holds the setup and notebooks for that approach so the models can be compared on the same task.
