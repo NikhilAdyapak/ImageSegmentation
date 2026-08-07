@@ -17,3 +17,7 @@ Pixellib/     Pixellib experiments
 ```
 
 Each folder holds the setup and notebooks for that approach so the models can be compared on the same task.
+
+---
+
+Built by Nikhil Adyapak · [Portfolio](https://nikhiladyapak.github.io/) · [LinkedIn](https://www.linkedin.com/in/nikhil-adyapak)
